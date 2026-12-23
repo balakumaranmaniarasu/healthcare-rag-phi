@@ -68,9 +68,7 @@ Two JSON shapes are supported in \`data/raw/\`:
 telecom, address, birthDate), \`Encounter\`, \`Condition\` (ICD-10-CM coding), \`Observation\` (LOINC coding, value)
 and a \`DocumentReference\` holding the narrative.
 
-The starter ships **20 records** for 10 synthetic patients (14 notes/lab reports, 6 FHIR bundles).
-**Next step: expand to 50 to 100 records** so retrieval is tested on more look-alike documents, and add
-records that share patients so the per-patient date shift is exercised more.
+The project contains 80 synthetic records for 22 synthetic patients: 20 starter records plus 60 added records, including near-duplicate notes so retrieval is tested on look-alike documents.
 
 ## PHI masking step
 
@@ -157,7 +155,6 @@ On the starter data (20 synthetic documents, 15 questions), hit rate@1 and hit r
 
 ## What to improve
 
-- Expand to 50 to 100 synthetic records, including near-duplicate notes, to make evaluation meaningful.
 - Add NER-based de-identification (for example a clinical NER model) alongside regex masking, and measure
   masking recall on labeled synthetic PHI.
 - Try better chunking (sentence-aware, 200 to 400 words) and compare embedding models.
@@ -167,19 +164,6 @@ On the starter data (20 synthetic documents, 15 questions), hit rate@1 and hit r
 - Add unit tests for masking and date shifting, and a CI check that runs the quality gate.
 - Map the local pieces to a cloud design (object storage landing zone, warehouse tables, governed views).
 
-## Push to GitHub
+## Repository
 
-Create an empty public repository named \`healthcare-rag-phi\` at https://github.com/balakumaranmaniarasu
-(no README, license or .gitignore on GitHub), then from the project folder in WSL:
-
-\`\`\`bash
-git init
-git add .
-git status        # confirm .venv/, chroma_db/ and data/masked/_ingested.jsonl are NOT listed
-git commit -m "Healthcare RAG pipeline with PHI masking (synthetic data)"
-git branch -M main
-git remote add origin https://github.com/balakumaranmaniarasu/healthcare-rag-phi.git
-git push -u origin main
-\`\`\`
-
-GitHub asks for a personal access token instead of a password when pushing over HTTPS.
+https://github.com/balakumaranmaniarasu/healthcare-rag-phi
