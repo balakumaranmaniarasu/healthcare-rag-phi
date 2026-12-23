@@ -4,7 +4,7 @@ A retrieval-augmented generation (RAG) pipeline over **synthetic** clinical note
 Patient identifiers are masked **before** anything is chunked, embedded or indexed. Everything runs locally
 and free on WSL2 Ubuntu: no cloud account, no API keys, no paid services.
 
-> **Synthetic data only.** Every record in \`data/raw/\` was made up for this project: fake names, fake MRNs,
+> **Synthetic data only.** Every record in `data/raw/` was made up for this project: fake names, fake MRNs,
 > 555 phone numbers, examplecorp.com emails and made-up addresses. Never put real patient data in this repo.
 > The masking here is a portfolio demonstration, not a certified HIPAA de-identification method.
 
@@ -22,7 +22,7 @@ index or an LLM spreads PHI into new systems. This project shows a data-engineer
 
 ## Architecture
 
-\`\`\`mermaid
+```mermaid
 flowchart LR
     A[data/raw/*.json<br/>synthetic notes + FHIR bundles] --> B[ingest.py<br/>extract text + metadata<br/>drop empty, log counts]
     B --> C[data/masked/_ingested.jsonl<br/>intermediate, still has PHI]
@@ -35,24 +35,24 @@ flowchart LR
     H --> I[search.py<br/>top-k chunks + sources]
     I --> J[answer.py<br/>optional local Ollama<br/>answers only from chunks, cites doc ids]
     H --> K[evaluate.py<br/>hit rate@k on eval/questions.json]
-\`\`\`
+```
 
 | Stage | File | Output |
 |---|---|---|
-| Ingest | \`src/ingest.py\` | \`data/masked/_ingested.jsonl\` (intermediate, gitignored) |
-| Mask PHI | \`src/mask.py\` | \`data/masked/masked_documents.jsonl\` |
-| Quality checks, orchestration | \`src/pipeline.py\` | \`eval/pipeline_run.json\` (counts per stage) |
-| Chunk, embed, store | \`src/embed.py\` | \`data/masked/chunks.jsonl\`, \`chroma_db/\` |
-| Search | \`src/search.py\` | top-k chunks with doc id, type, date, source file, score |
-| Answer (optional) | \`src/answer.py\` | cited answer from local Ollama, or retrieved chunks if Ollama is missing |
-| Evaluate | \`src/evaluate.py\` | \`eval/results.json\` |
+| Ingest | `src/ingest.py` | `data/masked/_ingested.jsonl` (intermediate, gitignored) |
+| Mask PHI | `src/mask.py` | `data/masked/masked_documents.jsonl` |
+| Quality checks, orchestration | `src/pipeline.py` | `eval/pipeline_run.json` (counts per stage) |
+| Chunk, embed, store | `src/embed.py` | `data/masked/chunks.jsonl`, `chroma_db/` |
+| Search | `src/search.py` | top-k chunks with doc id, type, date, source file, score |
+| Answer (optional) | `src/answer.py` | cited answer from local Ollama, or retrieved chunks if Ollama is missing |
+| Evaluate | `src/evaluate.py` | `eval/results.json` |
 
 ## Data format
 
-Two JSON shapes are supported in \`data/raw/\`:
+Two JSON shapes are supported in `data/raw/`:
 
-**Clinical note / lab report** (\`note_*.json\`):
-\`\`\`json
+**Clinical note / lab report** (`note_*.json`):
+```json
 {
   "doc_id": "NOTE-001",
   "doc_type": "progress_note",
@@ -62,28 +62,28 @@ Two JSON shapes are supported in \`data/raw/\`:
   "text": "free-text note",
   "codes": {"icd10": ["E11.9"], "loinc": ["4548-4"]}
 }
-\`\`\`
+```
 
-**FHIR-style bundle** (\`fhir_*.json\`): a simplified FHIR R4 \`Bundle\` with \`Patient\` (identifier MRN, name,
-telecom, address, birthDate), \`Encounter\`, \`Condition\` (ICD-10-CM coding), \`Observation\` (LOINC coding, value)
-and a \`DocumentReference\` holding the narrative.
+**FHIR-style bundle** (`fhir_*.json`): a simplified FHIR R4 `Bundle` with `Patient` (identifier MRN, name,
+telecom, address, birthDate), `Encounter`, `Condition` (ICD-10-CM coding), `Observation` (LOINC coding, value)
+and a `DocumentReference` holding the narrative.
 
 The project contains 80 synthetic records for 22 synthetic patients: 20 starter records plus 60 added records, including near-duplicate notes so retrieval is tested on look-alike documents.
 
 ## PHI masking step
 
-\`src/mask.py\` is deliberately separate from ingest and indexing, so it can be reviewed and tested on its own.
+`src/mask.py` is deliberately separate from ingest and indexing, so it can be reviewed and tested on its own.
 
 - **Names:** replaced using the structured patient fields (full name, and given/family names in FHIR), plus a
-  pattern for \`Patient: First Last\` -> \`[NAME]\`.
-- **MRN:** labeled field and \`MRN-########\` pattern -> \`[MRN]\`.
-- **Phone, email, address:** labeled fields plus regex patterns -> \`[PHONE]\`, \`[EMAIL]\`, \`[ADDRESS]\`.
-- **Dates:** every date (ISO \`2026-02-10\`, US \`02/10/2026\`, long \`February 10, 2026\`, and DOB) is shifted by a
+  pattern for `Patient: First Last` -> `[NAME]`.
+- **MRN:** labeled field and `MRN-########` pattern -> `[MRN]`.
+- **Phone, email, address:** labeled fields plus regex patterns -> `[PHONE]`, `[EMAIL]`, `[ADDRESS]`.
+- **Dates:** every date (ISO `2026-02-10`, US `02/10/2026`, long `February 10, 2026`, and DOB) is shifted by a
   fixed number of days per patient, between 1 and 365 days forward or back. The offset comes from a keyed
   hash (HMAC-SHA256) of the MRN, so the same patient gets the same shift in every document and time gaps
   between that patient's events are preserved. The MRN is not stored in the masked output. Set your own key
-  with \`export PHI_SHIFT_SECRET=...\`.
-- **Quality gate:** \`src/pipeline.py\` checks the masked output for empty text, duplicate doc ids, leftover
+  with `export PHI_SHIFT_SECRET=...`.
+- **Quality gate:** `src/pipeline.py` checks the masked output for empty text, duplicate doc ids, leftover
   email/phone/MRN/address patterns, any original identifier value, and unshifted document dates. It stops
   with a non-zero exit code if any check fails.
 
@@ -93,34 +93,34 @@ and human review.
 
 ## Install (WSL2 Ubuntu)
 
-\`\`\`bash
+```bash
 sudo apt update
 sudo apt install -y python3 python3-venv python3-pip git
 python3 --version          # must be 3.11 or newer (Ubuntu 24.04 ships 3.12)
-\`\`\`
+```
 
 Unzip or clone the project, then:
 
-\`\`\`bash
+```bash
 cd ~/projects/healthcare-rag-phi
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-\`\`\`
+```
 
-The first pipeline run downloads the \`all-MiniLM-L6-v2\` embedding model (about 90 MB) from Hugging Face.
+The first pipeline run downloads the `all-MiniLM-L6-v2` embedding model (about 90 MB) from Hugging Face.
 After that it works offline.
 
 Optional local LLM for generated answers:
 
-\`\`\`bash
+```bash
 curl -fsSL https://ollama.com/install.sh | sh
 ollama pull llama3.2
-\`\`\`
+```
 
 ## Run
 
-\`\`\`bash
+```bash
 source .venv/bin/activate
 
 # Everything: ingest -> mask -> quality checks -> embed -> store -> evaluate
@@ -133,15 +133,15 @@ python -m src.embed
 python -m src.search "which patient had a meniscus tear" --k 3
 python -m src.answer "What medication was started for atrial fibrillation?" --k 3
 python -m src.evaluate --k 3
-\`\`\`
+```
 
-If Ollama is not installed or not running, \`src/answer.py\` prints the retrieved chunks and their sources
+If Ollama is not installed or not running, `src/answer.py` prints the retrieved chunks and their sources
 instead of failing.
 
 ## Evaluation
 
-\`eval/questions.json\` has 15 test questions, each with the expected source doc id(s).
-\`src/evaluate.py\` computes **hit rate@k**: the share of questions where at least one expected doc id is in the
+`eval/questions.json` has 15 test questions, each with the expected source doc id(s).
+`src/evaluate.py` computes **hit rate@k**: the share of questions where at least one expected doc id is in the
 top-k retrieved chunks.
 
 | Metric | Starter data (20 docs) | After expanding to 80 docs |
