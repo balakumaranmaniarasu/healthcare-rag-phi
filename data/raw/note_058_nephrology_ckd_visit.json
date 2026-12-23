@@ -1,0 +1,23 @@
+{
+  "doc_id": "NOTE-058",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Nadia Hussain",
+    "mrn": "MRN-93502718",
+    "dob": "1985-04-04",
+    "phone": "(951) 555-0157",
+    "email": "nadia.hussain@examplecorp.com",
+    "address": "2209 Market St, Corona, CA 92879"
+  },
+  "encounter_date": "2026-02-04",
+  "title": "Nephrology CKD visit",
+  "text": "Patient: Nadia Hussain (DOB 1985-04-04) seen on 02/04/2026 for nephrology visit for chronic kidney disease stage 3a. eGFR 52 mL/min, stable. Urine albumin mildly elevated. Continue ACE inhibitor, avoid NSAIDs. Follow-up interval discussed with the patient.",
+  "codes": {
+    "icd10": [
+      "N18.31"
+    ],
+    "loinc": [
+      "33914-3"
+    ]
+  }
+}

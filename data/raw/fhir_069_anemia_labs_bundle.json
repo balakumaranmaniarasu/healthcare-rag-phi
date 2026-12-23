@@ -1,0 +1,128 @@
+{
+  "doc_id": "FHIR-069",
+  "doc_type": "fhir_bundle",
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-05-09T09:30:00Z",
+  "title": "Anemia labs bundle",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-2817",
+        "identifier": [
+          {
+            "type": {
+              "text": "MRN"
+            },
+            "value": "MRN-30592817"
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "given": [
+              "Elena"
+            ],
+            "family": "Petrova"
+          }
+        ],
+        "birthDate": "1952-06-15",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(951) 555-0163"
+          },
+          {
+            "system": "email",
+            "value": "elena.petrova@examplecorp.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "2431 Market St"
+            ],
+            "city": "Ontario",
+            "state": "CA",
+            "postalCode": "91761"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-fhir-069",
+        "status": "finished",
+        "period": {
+          "start": "2026-05-09"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "D50.9",
+              "display": "Iron deficiency anemia, unspecified"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "text": "active"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "718-7",
+              "display": "Hemoglobin"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-05-09",
+        "valueQuantity": {
+          "value": 9.4,
+          "unit": "g/dL"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2276-4",
+              "display": "Ferritin"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-05-09",
+        "valueQuantity": {
+          "value": 6,
+          "unit": "ng/mL"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "description": "Anemia labs bundle",
+        "content_text": "Summary for Elena Petrova: iron deficiency anemia. Hemoglobin 9.4 g/dL, ferritin 6 ng/mL. IV iron infusion scheduled."
+      }
+    }
+  ]
+}

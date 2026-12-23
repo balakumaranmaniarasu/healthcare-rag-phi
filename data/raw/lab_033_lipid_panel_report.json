@@ -1,0 +1,23 @@
+{
+  "doc_id": "LAB-033",
+  "doc_type": "lab_report",
+  "patient": {
+    "name": "Owen Murphy",
+    "mrn": "MRN-37194628",
+    "dob": "1959-08-18",
+    "phone": "(951) 555-0132",
+    "email": "owen.murphy@examplecorp.com",
+    "address": "1284 Market St, Corona, CA 92879"
+  },
+  "encounter_date": "2026-04-10",
+  "title": "Lipid panel report",
+  "text": "Patient: Owen Murphy (DOB 1959-08-18) seen on 04/10/2026 for fasting lipid panel: total cholesterol 232 mg/dL, LDL 158 mg/dL, HDL 41 mg/dL, triglycerides 165 mg/dL. LDL above goal.",
+  "codes": {
+    "icd10": [
+      "E78.5"
+    ],
+    "loinc": [
+      "13457-7"
+    ]
+  }
+}

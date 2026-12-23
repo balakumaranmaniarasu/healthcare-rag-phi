@@ -1,0 +1,108 @@
+{
+  "doc_id": "FHIR-067",
+  "doc_type": "fhir_bundle",
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-03-05T09:30:00Z",
+  "title": "Heart failure labs bundle",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-0193",
+        "identifier": [
+          {
+            "type": {
+              "text": "MRN"
+            },
+            "value": "MRN-88420193"
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "given": [
+              "Fatima"
+            ],
+            "family": "Al-Sayed"
+          }
+        ],
+        "birthDate": "1987-04-25",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(951) 555-0161"
+          },
+          {
+            "system": "email",
+            "value": "fatima.al-sayed@examplecorp.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "2357 Market St"
+            ],
+            "city": "Moreno Valley",
+            "state": "CA",
+            "postalCode": "92553"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-fhir-067",
+        "status": "finished",
+        "period": {
+          "start": "2026-03-05"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "I50.22",
+              "display": "Chronic systolic heart failure"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "text": "active"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "30934-4",
+              "display": "BNP"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-03-05",
+        "valueQuantity": {
+          "value": 640,
+          "unit": "pg/mL"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "description": "Heart failure labs bundle",
+        "content_text": "Summary for Fatima Al-Sayed: heart failure with reduced ejection fraction. BNP elevated at 640 pg/mL. Increased sacubitril valsartan dose."
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "doc_id": "NOTE-054",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Grace Osei",
+    "mrn": "MRN-19047382",
+    "dob": "1989-09-12",
+    "phone": "(951) 555-0153",
+    "email": "grace.osei@examplecorp.com",
+    "address": "2061 Market St, Ontario, CA 91761"
+  },
+  "encounter_date": "2026-07-19",
+  "title": "Hypertension visit",
+  "text": "Patient: Grace Osei (DOB 1989-09-12) seen on 07/19/2026 for seen for blood pressure check. Readings 132/84 on losartan 50 mg. No dizziness. Plan: continue current dose, low sodium diet, follow up in 3 months.",
+  "codes": {
+    "icd10": [
+      "I10"
+    ],
+    "loinc": [
+      "8480-6"
+    ]
+  }
+}

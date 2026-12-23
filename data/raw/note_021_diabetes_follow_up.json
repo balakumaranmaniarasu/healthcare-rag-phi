@@ -1,0 +1,23 @@
+{
+  "doc_id": "NOTE-021",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "James Whitfield",
+    "mrn": "MRN-66104825",
+    "dob": "1948-01-09",
+    "phone": "(951) 555-0120",
+    "email": "james.whitfield@examplecorp.com",
+    "address": "840 Market St, Riverside, CA 92506"
+  },
+  "encounter_date": "2026-01-01",
+  "title": "Diabetes follow-up",
+  "text": "Patient: James Whitfield (DOB 1948-01-09) seen on 01/01/2026 for seen for type 2 diabetes follow-up. Taking metformin 500 mg twice daily. Fasting glucose 140 to 175 mg/dL. Hemoglobin A1c is 7.9%, up from 7.4%. Plan: increase metformin to 1000 mg twice daily and recheck A1c in 3 months.",
+  "codes": {
+    "icd10": [
+      "E11.9"
+    ],
+    "loinc": [
+      "4548-4"
+    ]
+  }
+}

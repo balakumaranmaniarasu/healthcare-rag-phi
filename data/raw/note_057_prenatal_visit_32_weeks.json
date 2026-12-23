@@ -1,0 +1,21 @@
+{
+  "doc_id": "NOTE-057",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "David Kim",
+    "mrn": "MRN-77382046",
+    "dob": "1963-03-08",
+    "phone": "(951) 555-0156",
+    "email": "david.kim@examplecorp.com",
+    "address": "2172 Market St, Moreno Valley, CA 92553"
+  },
+  "encounter_date": "2026-01-01",
+  "title": "Prenatal visit 32 weeks",
+  "text": "Patient: David Kim (DOB 1963-03-08) seen on 01/01/2026 for prenatal visit at 32 weeks. Fundal height consistent with dates, fetal heart rate 145. Glucose tolerance test was normal. Discussed kick counts and birth plan.",
+  "codes": {
+    "icd10": [
+      "Z34.83"
+    ],
+    "loinc": []
+  }
+}

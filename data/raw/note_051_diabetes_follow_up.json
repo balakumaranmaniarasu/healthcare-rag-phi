@@ -1,0 +1,23 @@
+{
+  "doc_id": "NOTE-051",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Arjun Mehta",
+    "mrn": "MRN-48261937",
+    "dob": "1977-12-01",
+    "phone": "(951) 555-0150",
+    "email": "arjun.mehta@examplecorp.com",
+    "address": "1950 Market St, Riverside, CA 92506"
+  },
+  "encounter_date": "2026-04-10",
+  "title": "Diabetes follow-up",
+  "text": "Patient: Arjun Mehta (DOB 1977-12-01) seen on 04/10/2026 for seen for type 2 diabetes follow-up. Taking metformin 500 mg twice daily. Fasting glucose 140 to 175 mg/dL. Hemoglobin A1c is 7.9%, up from 7.4%. Plan: increase metformin to 1000 mg twice daily and recheck A1c in 3 months.",
+  "codes": {
+    "icd10": [
+      "E11.9"
+    ],
+    "loinc": [
+      "4548-4"
+    ]
+  }
+}

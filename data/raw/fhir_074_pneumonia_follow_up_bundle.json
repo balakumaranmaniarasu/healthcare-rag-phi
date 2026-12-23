@@ -1,0 +1,108 @@
+{
+  "doc_id": "FHIR-074",
+  "doc_type": "fhir_bundle",
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-02-19T09:30:00Z",
+  "title": "Pneumonia follow-up bundle",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-7063",
+        "identifier": [
+          {
+            "type": {
+              "text": "MRN"
+            },
+            "value": "MRN-24817063"
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "given": [
+              "Luis"
+            ],
+            "family": "Ortega"
+          }
+        ],
+        "birthDate": "1969-07-07",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(951) 555-0168"
+          },
+          {
+            "system": "email",
+            "value": "luis.ortega@examplecorp.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "2616 Market St"
+            ],
+            "city": "Ontario",
+            "state": "CA",
+            "postalCode": "91761"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-fhir-074",
+        "status": "finished",
+        "period": {
+          "start": "2026-02-19"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "J18.9",
+              "display": "Pneumonia, unspecified organism"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "text": "active"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2708-6",
+              "display": "Oxygen saturation"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-02-19",
+        "valueQuantity": {
+          "value": 97,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "description": "Pneumonia follow-up bundle",
+        "content_text": "Summary for Luis Ortega: follow-up after community acquired pneumonia. Cough resolved, oxygen saturation 97% on room air. Repeat chest x-ray in 6 weeks."
+      }
+    }
+  ]
+}

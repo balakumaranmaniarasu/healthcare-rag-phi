@@ -1,0 +1,21 @@
+{
+  "doc_id": "NOTE-025",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Thomas Nguyen",
+    "mrn": "MRN-40827651",
+    "dob": "1955-07-21",
+    "phone": "(951) 555-0124",
+    "email": "thomas.nguyen@examplecorp.com",
+    "address": "988 Market St, Fontana, CA 92335"
+  },
+  "encounter_date": "2026-05-13",
+  "title": "Asthma follow-up",
+  "text": "Patient: Thomas Nguyen (DOB 1955-07-21) seen on 05/13/2026 for seen after asthma flare. Uses albuterol rescue inhaler 3 times a week. Started inhaled fluticasone daily. Peak flow 78% of predicted. Plan: review inhaler technique. Follow-up interval discussed with the patient.",
+  "codes": {
+    "icd10": [
+      "J45.901"
+    ],
+    "loinc": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "NOTE-006",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Robert Chen",
+    "mrn": "MRN-55039218",
+    "dob": "1949-05-17",
+    "phone": "626-555-0131",
+    "email": "robert.chen@examplecorp.com",
+    "address": "19 Temple Ave, Walnut, CA 91789"
+  },
+  "encounter_date": "2026-01-15",
+  "title": "Nephrology CKD visit",
+  "text": "Patient: Robert Chen followed in nephrology clinic on 01/15/2026 for chronic kidney disease stage 3b. eGFR 38 mL/min, down from 44 six months ago. Urine albumin-creatinine ratio 320 mg/g. Blood pressure 138/80 on losartan. Reviewed low sodium, moderate protein diet and avoidance of NSAIDs. Plan: continue losartan, start dapagliflozin, repeat labs in 3 months, discuss fistula planning if eGFR falls below 20.",
+  "codes": {
+    "icd10": [
+      "N18.32"
+    ],
+    "loinc": [
+      "33914-3",
+      "9318-7"
+    ]
+  }
+}

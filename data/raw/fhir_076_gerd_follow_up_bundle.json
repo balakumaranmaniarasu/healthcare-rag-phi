@@ -1,0 +1,88 @@
+{
+  "doc_id": "FHIR-076",
+  "doc_type": "fhir_bundle",
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-04-23T09:30:00Z",
+  "title": "GERD follow-up bundle",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-6540",
+        "identifier": [
+          {
+            "type": {
+              "text": "MRN"
+            },
+            "value": "MRN-13796540"
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "given": [
+              "Kevin"
+            ],
+            "family": "Brooks"
+          }
+        ],
+        "birthDate": "1983-12-05",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(951) 555-0170"
+          },
+          {
+            "system": "email",
+            "value": "kevin.brooks@examplecorp.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "2690 Market St"
+            ],
+            "city": "Riverside",
+            "state": "CA",
+            "postalCode": "92506"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-fhir-076",
+        "status": "finished",
+        "period": {
+          "start": "2026-04-23"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "K21.9",
+              "display": "Gastro-esophageal reflux disease without esophagitis"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "text": "active"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "description": "GERD follow-up bundle",
+        "content_text": "Summary for Kevin Brooks: GERD follow-up. Symptoms controlled on omeprazole 20 mg daily. Plan to step down to as needed famotidine."
+      }
+    }
+  ]
+}

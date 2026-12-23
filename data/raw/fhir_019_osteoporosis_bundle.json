@@ -1,0 +1,128 @@
+{
+  "doc_id": "FHIR-019",
+  "doc_type": "fhir_bundle",
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-02-20T10:15:00Z",
+  "title": "Osteoporosis screening bundle",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-4825",
+        "identifier": [
+          {
+            "type": {
+              "text": "MRN"
+            },
+            "value": "MRN-66104825"
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "given": [
+              "James"
+            ],
+            "family": "Whitfield"
+          }
+        ],
+        "birthDate": "1954-01-30",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "909-555-0163"
+          },
+          {
+            "system": "email",
+            "value": "j.whitfield@examplecorp.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "415 Haven Ave"
+            ],
+            "city": "Rancho Cucamonga",
+            "state": "CA",
+            "postalCode": "91730"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-fhir-019",
+        "status": "finished",
+        "period": {
+          "start": "2026-02-20"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "M81.0",
+              "display": "Age-related osteoporosis without current pathological fracture"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "text": "active"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "80948-3",
+              "display": "DXA femoral neck T-score"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-02-20",
+        "valueQuantity": {
+          "value": -2.7,
+          "unit": "{T-score}"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "1989-3",
+              "display": "Vitamin D 25-hydroxy"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-02-20",
+        "valueQuantity": {
+          "value": 24,
+          "unit": "ng/mL"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "description": "Osteoporosis screening bundle",
+        "content_text": "Summary for James Whitfield: DXA bone density scan shows T-score of -2.7 at the femoral neck, consistent with osteoporosis. History of low trauma wrist fracture last year. Started alendronate 70 mg weekly, calcium and vitamin D supplementation, fall prevention review."
+      }
+    }
+  ]
+}

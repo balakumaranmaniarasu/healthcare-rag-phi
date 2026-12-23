@@ -1,0 +1,22 @@
+{
+  "doc_id": "NOTE-013",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Meera Subramanian",
+    "mrn": "MRN-30581772",
+    "dob": "1988-07-21",
+    "phone": "(909) 555-0119",
+    "email": "meera.sub@examplecorp.com",
+    "address": "2210 Euclid Ave, Ontario, CA 91762"
+  },
+  "encounter_date": "2026-01-19",
+  "title": "Neurology migraine visit",
+  "text": "Patient: Meera Subramanian seen in neurology on 01/19/2026 for migraine without aura occurring 8 days per month. Headaches are unilateral, throbbing, with nausea and light sensitivity, lasting up to 12 hours. Uses sumatriptan as needed about 10 days per month, raising concern for medication overuse. Neurologic exam normal. Plan: start propranolol 40 mg twice daily for prevention, limit acute medication to 8 days per month, headache diary.",
+  "codes": {
+    "icd10": [
+      "G43.009",
+      "G44.41"
+    ],
+    "loinc": []
+  }
+}

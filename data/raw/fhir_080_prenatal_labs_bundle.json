@@ -1,0 +1,108 @@
+{
+  "doc_id": "FHIR-080",
+  "doc_type": "fhir_bundle",
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-08-06T09:30:00Z",
+  "title": "Prenatal labs bundle",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-9218",
+        "identifier": [
+          {
+            "type": {
+              "text": "MRN"
+            },
+            "value": "MRN-55039218"
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "given": [
+              "Robert"
+            ],
+            "family": "Chen"
+          }
+        ],
+        "birthDate": "1958-09-17",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(951) 555-0174"
+          },
+          {
+            "system": "email",
+            "value": "robert.chen@examplecorp.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "2838 Market St"
+            ],
+            "city": "Fontana",
+            "state": "CA",
+            "postalCode": "92335"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-fhir-080",
+        "status": "finished",
+        "period": {
+          "start": "2026-08-06"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "O99.013",
+              "display": "Anemia complicating pregnancy, third trimester"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "text": "active"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "718-7",
+              "display": "Hemoglobin"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-08-06",
+        "valueQuantity": {
+          "value": 10.6,
+          "unit": "g/dL"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "description": "Prenatal labs bundle",
+        "content_text": "Summary for Robert Chen: prenatal labs at 28 weeks. Hemoglobin 10.6 g/dL, mild anemia. Started prenatal vitamin with extra iron."
+      }
+    }
+  ]
+}

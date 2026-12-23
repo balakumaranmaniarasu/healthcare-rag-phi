@@ -1,0 +1,23 @@
+{
+  "doc_id": "NOTE-052",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Asha Raman",
+    "mrn": "MRN-48213057",
+    "dob": "1972-03-14",
+    "phone": "(951) 555-0151",
+    "email": "asha.raman@examplecorp.com",
+    "address": "1987 Market St, Moreno Valley, CA 92553"
+  },
+  "encounter_date": "2026-05-13",
+  "title": "Diabetes follow-up",
+  "text": "Patient: Asha Raman (DOB 1972-03-14) seen on 05/13/2026 for seen for type 2 diabetes review. Continues glipizide 5 mg daily. Reports occasional hypoglycemia in the afternoon. Hemoglobin A1c is 6.8%. Plan: reduce glipizide and review diet. Follow-up interval discussed with the patient.",
+  "codes": {
+    "icd10": [
+      "E11.9"
+    ],
+    "loinc": [
+      "4548-4"
+    ]
+  }
+}

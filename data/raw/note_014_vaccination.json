@@ -1,0 +1,21 @@
+{
+  "doc_id": "NOTE-014",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Robert Chen",
+    "mrn": "MRN-55039218",
+    "dob": "1949-05-17",
+    "phone": "626-555-0131",
+    "email": "robert.chen@examplecorp.com",
+    "address": "19 Temple Ave, Walnut, CA 91789"
+  },
+  "encounter_date": "2026-10-08",
+  "title": "Immunization visit",
+  "text": "Robert Chen (DOB 1949-05-17) seen on October 8, 2025 for seasonal immunizations. Received inactivated influenza vaccine and updated COVID-19 vaccine in the left deltoid. Pneumococcal vaccine PCV20 reviewed and scheduled for next visit. No allergic reactions observed during 15 minute wait. Reviewed expected mild soreness at injection site.",
+  "codes": {
+    "icd10": [
+      "Z23"
+    ],
+    "loinc": []
+  }
+}

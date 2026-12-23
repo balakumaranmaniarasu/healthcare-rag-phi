@@ -1,0 +1,23 @@
+{
+  "doc_id": "NOTE-007",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Fatima Al-Sayed",
+    "mrn": "MRN-88420193",
+    "dob": "1981-12-05",
+    "phone": "(714) 555-0158",
+    "email": "fatima.alsayed@examplecorp.com",
+    "address": "3050 Orangethorpe Ave, Fullerton, CA 92831"
+  },
+  "encounter_date": "2026-02-25",
+  "title": "Behavioral health follow-up",
+  "text": "Fatima Al-Sayed (DOB 1981-12-05) attended behavioral health follow-up on February 25, 2026 for major depressive disorder, moderate. PHQ-9 score 11, down from 17 at intake. Started sertraline 50 mg six weeks ago, tolerating well with mild nausea that has resolved. Sleep improved, appetite normal. Denies suicidal ideation. Continues weekly cognitive behavioral therapy. Plan: increase sertraline to 75 mg, follow up in 4 weeks.",
+  "codes": {
+    "icd10": [
+      "F32.1"
+    ],
+    "loinc": [
+      "44261-6"
+    ]
+  }
+}

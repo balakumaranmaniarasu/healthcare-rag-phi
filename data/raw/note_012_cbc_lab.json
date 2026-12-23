@@ -1,0 +1,26 @@
+{
+  "doc_id": "LAB-012",
+  "doc_type": "lab_report",
+  "patient": {
+    "name": "Asha Raman",
+    "mrn": "MRN-48213057",
+    "dob": "1972-03-14",
+    "phone": "(951) 555-0142",
+    "email": "asha.raman@examplecorp.com",
+    "address": "1420 Magnolia Ave, Riverside, CA 92506"
+  },
+  "encounter_date": "2026-02-10",
+  "title": "CBC and iron studies",
+  "text": "Complete blood count for Asha Raman drawn on February 10, 2026. Hemoglobin 10.4 g/dL (low), hematocrit 32%, MCV 76 fL (low). Ferritin 9 ng/mL (low), consistent with iron deficiency anemia. Patient reports heavy menstrual bleeding. Plan from ordering provider: oral ferrous sulfate 325 mg every other day, evaluate source of blood loss, repeat CBC in 6 weeks.",
+  "codes": {
+    "icd10": [
+      "D50.9"
+    ],
+    "loinc": [
+      "718-7",
+      "4544-3",
+      "787-2",
+      "2276-4"
+    ]
+  }
+}

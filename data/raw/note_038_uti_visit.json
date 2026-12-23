@@ -1,0 +1,21 @@
+{
+  "doc_id": "NOTE-038",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Sofia Ramirez",
+    "mrn": "MRN-52918374",
+    "dob": "2001-02-27",
+    "phone": "(951) 555-0137",
+    "email": "sofia.ramirez@examplecorp.com",
+    "address": "1469 Market St, Corona, CA 92879"
+  },
+  "encounter_date": "2026-09-25",
+  "title": "UTI visit",
+  "text": "Patient: Sofia Ramirez (DOB 2001-02-27) seen on 09/25/2026 for seen for burning urination and frequency for 2 days. Urinalysis positive for nitrites and leukocyte esterase. Started nitrofurantoin 100 mg twice daily for 5 days. Patient verbalized understanding of the plan.",
+  "codes": {
+    "icd10": [
+      "N39.0"
+    ],
+    "loinc": []
+  }
+}

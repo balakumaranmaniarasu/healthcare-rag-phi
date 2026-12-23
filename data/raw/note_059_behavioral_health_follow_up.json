@@ -1,0 +1,21 @@
+{
+  "doc_id": "NOTE-059",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Robert Chen",
+    "mrn": "MRN-55039218",
+    "dob": "1958-09-17",
+    "phone": "(951) 555-0158",
+    "email": "robert.chen@examplecorp.com",
+    "address": "2246 Market St, Ontario, CA 91761"
+  },
+  "encounter_date": "2026-03-07",
+  "title": "Behavioral health follow-up",
+  "text": "Patient: Robert Chen (DOB 1958-09-17) seen on 03/07/2026 for behavioral health follow-up for anxiety. GAD-7 score 9, improved from 14. Continues escitalopram 10 mg. Sleep improved. Plan: continue therapy every 2 weeks. Patient verbalized understanding of the plan.",
+  "codes": {
+    "icd10": [
+      "F41.1"
+    ],
+    "loinc": []
+  }
+}

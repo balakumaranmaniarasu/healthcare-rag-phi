@@ -1,0 +1,23 @@
+{
+  "doc_id": "NOTE-061",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Luis Ortega",
+    "mrn": "MRN-24817063",
+    "dob": "1969-07-07",
+    "phone": "(951) 555-0160",
+    "email": "luis.ortega@examplecorp.com",
+    "address": "2320 Market St, Riverside, CA 92506"
+  },
+  "encounter_date": "2026-05-13",
+  "title": "Thyroid follow-up",
+  "text": "Patient: Luis Ortega (DOB 1969-07-07) seen on 05/13/2026 for hypothyroidism follow-up. TSH 5.6 mIU/L on levothyroxine 75 mcg. Reports fatigue. Plan: increase levothyroxine to 88 mcg and repeat TSH in 6 weeks. Follow-up interval discussed with the patient.",
+  "codes": {
+    "icd10": [
+      "E03.9"
+    ],
+    "loinc": [
+      "3016-3"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "doc_id": "LAB-063",
+  "doc_type": "lab_report",
+  "patient": {
+    "name": "Marcus Hill",
+    "mrn": "MRN-64029183",
+    "dob": "1971-10-03",
+    "phone": "(951) 555-0162",
+    "email": "marcus.hill@examplecorp.com",
+    "address": "2394 Market St, Corona, CA 92879"
+  },
+  "encounter_date": "2026-07-19",
+  "title": "Lipid panel report",
+  "text": "Patient: Marcus Hill (DOB 1971-10-03) seen on 07/19/2026 for fasting lipid panel: total cholesterol 232 mg/dL, LDL 158 mg/dL, HDL 41 mg/dL, triglycerides 165 mg/dL. LDL above goal.",
+  "codes": {
+    "icd10": [
+      "E78.5"
+    ],
+    "loinc": [
+      "13457-7"
+    ]
+  }
+}

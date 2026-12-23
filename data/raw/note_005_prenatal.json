@@ -1,0 +1,25 @@
+{
+  "doc_id": "NOTE-005",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Lucia Fernandez",
+    "mrn": "MRN-21947360",
+    "dob": "1995-09-09",
+    "phone": "(626) 555-0175",
+    "email": "lucia.fernandez@examplecorp.com",
+    "address": "730 Mission Blvd, Pomona, CA 91766"
+  },
+  "encounter_date": "2026-03-11",
+  "title": "Prenatal visit 28 weeks",
+  "text": "Lucia Fernandez, DOB 1995-09-09, seen on March 11, 2026 for routine prenatal visit at 28 weeks gestation. Fundal height 28 cm, fetal heart tones 145 bpm. One hour glucose challenge test result 152 mg/dL, so a three hour glucose tolerance test is scheduled to evaluate for gestational diabetes. RhoGAM administered today as patient is Rh negative. Discussed kick counts and warning signs of preeclampsia.",
+  "codes": {
+    "icd10": [
+      "Z34.83",
+      "O24.419"
+    ],
+    "loinc": [
+      "1504-0",
+      "8867-4"
+    ]
+  }
+}

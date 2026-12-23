@@ -1,0 +1,24 @@
+{
+  "doc_id": "NOTE-009",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Ananya Iyer",
+    "mrn": "MRN-92651837",
+    "dob": "1990-02-11",
+    "phone": "(951) 555-0196",
+    "email": "ananya.iyer@examplecorp.com",
+    "address": "1845 Alessandro Blvd, Moreno Valley, CA 92553"
+  },
+  "encounter_date": "2026-01-29",
+  "title": "Hypothyroidism follow-up",
+  "text": "Ananya Iyer, date of birth 1990-02-11, seen on January 29, 2026 for hypothyroidism follow-up. Reports fatigue and weight gain over the last two months. TSH 8.6 mIU/L, free T4 0.7 ng/dL. Currently taking levothyroxine 75 mcg daily, admits taking it with morning coffee. Plan: increase levothyroxine to 88 mcg, take on empty stomach 30 minutes before breakfast, repeat TSH in 6 weeks.",
+  "codes": {
+    "icd10": [
+      "E03.9"
+    ],
+    "loinc": [
+      "3016-3",
+      "3024-7"
+    ]
+  }
+}

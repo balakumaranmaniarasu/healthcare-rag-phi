@@ -1,0 +1,21 @@
+{
+  "doc_id": "NOTE-040",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Lucia Fernandez",
+    "mrn": "MRN-21947360",
+    "dob": "1996-06-30",
+    "phone": "(951) 555-0139",
+    "email": "lucia.fernandez@examplecorp.com",
+    "address": "1543 Market St, Fontana, CA 92335"
+  },
+  "encounter_date": "2026-02-04",
+  "title": "Sleep apnea consult",
+  "text": "Patient: Lucia Fernandez (DOB 1996-06-30) seen on 02/04/2026 for sleep medicine consult. Home sleep test shows apnea hypopnea index of 22, moderate obstructive sleep apnea. CPAP titration ordered. Follow-up interval discussed with the patient.",
+  "codes": {
+    "icd10": [
+      "G47.33"
+    ],
+    "loinc": []
+  }
+}

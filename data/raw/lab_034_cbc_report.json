@@ -1,0 +1,23 @@
+{
+  "doc_id": "LAB-034",
+  "doc_type": "lab_report",
+  "patient": {
+    "name": "Fatima Al-Sayed",
+    "mrn": "MRN-88420193",
+    "dob": "1987-04-25",
+    "phone": "(951) 555-0133",
+    "email": "fatima.al-sayed@examplecorp.com",
+    "address": "1321 Market St, Ontario, CA 91761"
+  },
+  "encounter_date": "2026-05-13",
+  "title": "CBC report",
+  "text": "Patient: Fatima Al-Sayed (DOB 1987-04-25) seen on 05/13/2026 for CBC: hemoglobin 10.8 g/dL, MCV 76 fL, ferritin 9 ng/mL, consistent with iron deficiency anemia. Started oral ferrous sulfate. Follow-up interval discussed with the patient.",
+  "codes": {
+    "icd10": [
+      "D50.9"
+    ],
+    "loinc": [
+      "718-7"
+    ]
+  }
+}

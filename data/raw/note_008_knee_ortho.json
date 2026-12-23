@@ -1,0 +1,22 @@
+{
+  "doc_id": "NOTE-008",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Kevin Brooks",
+    "mrn": "MRN-13796540",
+    "dob": "1977-06-26",
+    "phone": "714-555-0104",
+    "email": "kevin.brooks@examplecorp.com",
+    "address": "612 Brookhurst St, Anaheim, CA 92804"
+  },
+  "encounter_date": "2026-03-02",
+  "title": "Orthopedic knee consult",
+  "text": "Patient: Kevin Brooks evaluated on 03/02/2026 for right knee pain after a twisting injury while playing basketball. Exam shows effusion and positive McMurray test. MRI right knee on 02/27/2026 shows a medial meniscus tear and partial ACL sprain. Plan: physical therapy for 6 weeks, NSAIDs as needed, hinged knee brace. Arthroscopic partial meniscectomy discussed if symptoms persist after conservative care.",
+  "codes": {
+    "icd10": [
+      "S83.241A",
+      "M23.221"
+    ],
+    "loinc": []
+  }
+}

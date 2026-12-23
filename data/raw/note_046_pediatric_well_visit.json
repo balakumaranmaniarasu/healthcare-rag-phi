@@ -1,0 +1,21 @@
+{
+  "doc_id": "NOTE-046",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Meera Subramanian",
+    "mrn": "MRN-30581772",
+    "dob": "1994-11-20",
+    "phone": "(951) 555-0145",
+    "email": "meera.subramanian@examplecorp.com",
+    "address": "1765 Market St, Riverside, CA 92506"
+  },
+  "encounter_date": "2026-08-22",
+  "title": "Pediatric well visit",
+  "text": "Patient: Meera Subramanian (DOB 1994-11-20) seen on 08/22/2026 for well child visit at 4 years. Growth at 60th percentile. Vision screening passed. Received DTaP, IPV and MMR boosters. Follow-up interval discussed with the patient.",
+  "codes": {
+    "icd10": [
+      "Z00.129"
+    ],
+    "loinc": []
+  }
+}

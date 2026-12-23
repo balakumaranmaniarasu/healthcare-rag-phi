@@ -1,0 +1,21 @@
+{
+  "doc_id": "NOTE-036",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Nadia Hussain",
+    "mrn": "MRN-93502718",
+    "dob": "1985-04-04",
+    "phone": "(951) 555-0135",
+    "email": "nadia.hussain@examplecorp.com",
+    "address": "1395 Market St, Riverside, CA 92506"
+  },
+  "encounter_date": "2026-07-19",
+  "title": "Immunization visit",
+  "text": "Patient: Nadia Hussain (DOB 1985-04-04) seen on 07/19/2026 for immunization visit. Received influenza vaccine and updated COVID-19 booster. No adverse reaction observed after 15 minutes.",
+  "codes": {
+    "icd10": [
+      "Z23"
+    ],
+    "loinc": []
+  }
+}

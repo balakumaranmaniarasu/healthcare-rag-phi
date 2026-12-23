@@ -1,0 +1,23 @@
+{
+  "doc_id": "LAB-064",
+  "doc_type": "lab_report",
+  "patient": {
+    "name": "Hannah Cohen",
+    "mrn": "MRN-61739402",
+    "dob": "1998-01-23",
+    "phone": "(951) 555-0163",
+    "email": "hannah.cohen@examplecorp.com",
+    "address": "2431 Market St, Ontario, CA 91761"
+  },
+  "encounter_date": "2026-08-22",
+  "title": "CBC report",
+  "text": "Patient: Hannah Cohen (DOB 1998-01-23) seen on 08/22/2026 for CBC: hemoglobin 10.8 g/dL, MCV 76 fL, ferritin 9 ng/mL, consistent with iron deficiency anemia. Started oral ferrous sulfate. Follow-up interval discussed with the patient.",
+  "codes": {
+    "icd10": [
+      "D50.9"
+    ],
+    "loinc": [
+      "718-7"
+    ]
+  }
+}

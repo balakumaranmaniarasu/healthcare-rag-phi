@@ -1,0 +1,108 @@
+{
+  "doc_id": "FHIR-072",
+  "doc_type": "fhir_bundle",
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-08-15T09:30:00Z",
+  "title": "COPD spirometry bundle",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-7651",
+        "identifier": [
+          {
+            "type": {
+              "text": "MRN"
+            },
+            "value": "MRN-40827651"
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "given": [
+              "Thomas"
+            ],
+            "family": "Nguyen"
+          }
+        ],
+        "birthDate": "1955-07-21",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(951) 555-0166"
+          },
+          {
+            "system": "email",
+            "value": "thomas.nguyen@examplecorp.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "2542 Market St"
+            ],
+            "city": "Moreno Valley",
+            "state": "CA",
+            "postalCode": "92553"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-fhir-072",
+        "status": "finished",
+        "period": {
+          "start": "2026-08-15"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "J44.9",
+              "display": "Chronic obstructive pulmonary disease, unspecified"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "text": "active"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "20150-9",
+              "display": "FEV1"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-08-15",
+        "valueQuantity": {
+          "value": 58,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "description": "COPD spirometry bundle",
+        "content_text": "Summary for Thomas Nguyen: COPD with FEV1 58% predicted, moderate obstruction. Added long acting beta agonist to tiotropium."
+      }
+    }
+  ]
+}

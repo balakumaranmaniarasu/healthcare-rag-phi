@@ -1,0 +1,21 @@
+{
+  "doc_id": "NOTE-044",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Priya Natarajan",
+    "mrn": "MRN-31847265",
+    "dob": "1980-05-19",
+    "phone": "(951) 555-0143",
+    "email": "priya.natarajan@examplecorp.com",
+    "address": "1691 Market St, Ontario, CA 91761"
+  },
+  "encounter_date": "2026-06-16",
+  "title": "Oncology follow-up",
+  "text": "Patient: Priya Natarajan (DOB 1980-05-19) seen on 06/16/2026 for oncology follow-up after breast cancer surgery and radiation. On anastrozole. No evidence of recurrence on recent imaging. Bone density monitoring planned. Patient verbalized understanding of the plan.",
+  "codes": {
+    "icd10": [
+      "Z85.3"
+    ],
+    "loinc": []
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "doc_id": "FHIR-016",
+  "doc_type": "fhir_bundle",
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-02-27T10:15:00Z",
+  "title": "Atrial fibrillation bundle",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-7651",
+        "identifier": [
+          {
+            "type": {
+              "text": "MRN"
+            },
+            "value": "MRN-40827651"
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "given": [
+              "Thomas"
+            ],
+            "family": "Nguyen"
+          }
+        ],
+        "birthDate": "1960-08-19",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "951-555-0128"
+          },
+          {
+            "system": "email",
+            "value": "t.nguyen@examplecorp.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "930 Van Buren Blvd"
+            ],
+            "city": "Riverside",
+            "state": "CA",
+            "postalCode": "92503"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-fhir-016",
+        "status": "finished",
+        "period": {
+          "start": "2026-02-27"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "I48.91",
+              "display": "Unspecified atrial fibrillation"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "text": "active"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-02-27",
+        "valueQuantity": {
+          "value": 118,
+          "unit": "beats/min"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "description": "Atrial fibrillation bundle",
+        "content_text": "Summary for Thomas Nguyen: new atrial fibrillation found on ECG after palpitations. CHA2DS2-VASc score 3. Started apixaban 5 mg twice daily for stroke prevention and metoprolol for rate control. Cardiology referral placed, echocardiogram ordered."
+      }
+    }
+  ]
+}

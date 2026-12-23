@@ -1,0 +1,21 @@
+{
+  "doc_id": "NOTE-042",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Hannah Cohen",
+    "mrn": "MRN-61739402",
+    "dob": "1998-01-23",
+    "phone": "(951) 555-0141",
+    "email": "hannah.cohen@examplecorp.com",
+    "address": "1617 Market St, Moreno Valley, CA 92553"
+  },
+  "encounter_date": "2026-04-10",
+  "title": "Dermatology visit",
+  "text": "Patient: Hannah Cohen (DOB 1998-01-23) seen on 04/10/2026 for dermatology visit for plaque psoriasis on elbows and knees covering 4% body surface. Started topical calcipotriene and betamethasone.",
+  "codes": {
+    "icd10": [
+      "L40.0"
+    ],
+    "loinc": []
+  }
+}

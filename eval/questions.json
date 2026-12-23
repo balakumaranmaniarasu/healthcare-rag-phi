@@ -1,0 +1,107 @@
+[
+  {
+    "id": "Q01",
+    "question": "What was the hemoglobin A1c at the routine type 2 diabetes follow-up on metformin?",
+    "expected_doc_ids": [
+      "NOTE-001"
+    ]
+  },
+  {
+    "id": "Q02",
+    "question": "Which patient had high blood pressure and was started on amlodipine?",
+    "expected_doc_ids": [
+      "NOTE-002"
+    ]
+  },
+  {
+    "id": "Q03",
+    "question": "How was the asthma attack with wheezing treated in the emergency department?",
+    "expected_doc_ids": [
+      "NOTE-003"
+    ]
+  },
+  {
+    "id": "Q04",
+    "question": "What was the ejection fraction in the heart failure discharge summary?",
+    "expected_doc_ids": [
+      "NOTE-004"
+    ]
+  },
+  {
+    "id": "Q05",
+    "question": "Why was a three hour glucose tolerance test scheduled during the prenatal visit at 28 weeks?",
+    "expected_doc_ids": [
+      "NOTE-005"
+    ]
+  },
+  {
+    "id": "Q06",
+    "question": "What is the eGFR for the patient with chronic kidney disease stage 3b?",
+    "expected_doc_ids": [
+      "NOTE-006"
+    ]
+  },
+  {
+    "id": "Q07",
+    "question": "What was the PHQ-9 score for the patient with depression taking sertraline?",
+    "expected_doc_ids": [
+      "NOTE-007"
+    ]
+  },
+  {
+    "id": "Q08",
+    "question": "Which MRI showed a medial meniscus tear after a basketball injury?",
+    "expected_doc_ids": [
+      "NOTE-008"
+    ]
+  },
+  {
+    "id": "Q09",
+    "question": "Why was the levothyroxine dose increased for hypothyroidism?",
+    "expected_doc_ids": [
+      "NOTE-009"
+    ]
+  },
+  {
+    "id": "Q10",
+    "question": "What discharge plan was given after the COPD exacerbation, including home oxygen?",
+    "expected_doc_ids": [
+      "NOTE-010"
+    ]
+  },
+  {
+    "id": "Q11",
+    "question": "What were the LDL cholesterol and triglyceride results on the fasting lipid panel?",
+    "expected_doc_ids": [
+      "LAB-011"
+    ]
+  },
+  {
+    "id": "Q12",
+    "question": "Which lab results show iron deficiency anemia with low ferritin?",
+    "expected_doc_ids": [
+      "LAB-012"
+    ]
+  },
+  {
+    "id": "Q13",
+    "question": "Which patient has migraines and possible medication overuse of sumatriptan?",
+    "expected_doc_ids": [
+      "NOTE-013"
+    ]
+  },
+  {
+    "id": "Q14",
+    "question": "Which patient was started on apixaban for new atrial fibrillation?",
+    "expected_doc_ids": [
+      "FHIR-016"
+    ]
+  },
+  {
+    "id": "Q15",
+    "question": "What was the T-score on the DXA bone density scan for osteoporosis?",
+    "expected_doc_ids": [
+      "FHIR-019"
+    ]
+  }
+]

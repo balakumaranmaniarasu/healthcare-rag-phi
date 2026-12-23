@@ -1,0 +1,23 @@
+{
+  "doc_id": "NOTE-024",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Meera Subramanian",
+    "mrn": "MRN-30581772",
+    "dob": "1994-11-20",
+    "phone": "(951) 555-0123",
+    "email": "meera.subramanian@examplecorp.com",
+    "address": "951 Market St, Ontario, CA 91761"
+  },
+  "encounter_date": "2026-04-10",
+  "title": "Hypertension visit",
+  "text": "Patient: Meera Subramanian (DOB 1994-11-20) seen on 04/10/2026 for seen for blood pressure check. Readings 132/84 on losartan 50 mg. No dizziness. Plan: continue current dose, low sodium diet, follow up in 3 months.",
+  "codes": {
+    "icd10": [
+      "I10"
+    ],
+    "loinc": [
+      "8480-6"
+    ]
+  }
+}

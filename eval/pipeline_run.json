@@ -1,0 +1,30 @@
+{
+  "started_utc": "2026-12-22T23:54:37+00:00",
+  "finished_utc": "2026-12-22T23:54:51+00:00",
+  "stage_counts": {
+    "ingest": {
+      "files_found": 80,
+      "loaded": 80,
+      "dropped_empty": 0,
+      "failed_parse": 0
+    },
+    "mask": {
+      "masked": 80
+    },
+    "quality_checks": {
+      "checked": 80,
+      "problems": 0
+    },
+    "embed_store": {
+      "documents": 80,
+      "chunks": 80,
+      "stored": 80
+    },
+    "evaluate": {
+      "k": 3,
+      "questions": 15,
+      "hits": 15,
+      "hit_rate_at_k": 1.0
+    }
+  }
+}

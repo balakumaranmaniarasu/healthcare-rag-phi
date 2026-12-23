@@ -1,0 +1,148 @@
+{
+  "doc_id": "FHIR-015",
+  "doc_type": "fhir_bundle",
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-03-06T10:15:00Z",
+  "title": "Diabetes and kidney labs bundle",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-1837",
+        "identifier": [
+          {
+            "type": {
+              "text": "MRN"
+            },
+            "value": "MRN-92651837"
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "given": [
+              "Ananya"
+            ],
+            "family": "Iyer"
+          }
+        ],
+        "birthDate": "1990-02-11",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(951) 555-0196"
+          },
+          {
+            "system": "email",
+            "value": "ananya.iyer@examplecorp.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "1845 Alessandro Blvd"
+            ],
+            "city": "Moreno Valley",
+            "state": "CA",
+            "postalCode": "92553"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-fhir-015",
+        "status": "finished",
+        "period": {
+          "start": "2026-03-06"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E11.22",
+              "display": "Type 2 diabetes mellitus with diabetic chronic kidney disease"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "text": "active"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "4548-4",
+              "display": "Hemoglobin A1c"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-03-06",
+        "valueQuantity": {
+          "value": 8.4,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "33914-3",
+              "display": "eGFR"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-03-06",
+        "valueQuantity": {
+          "value": 62,
+          "unit": "mL/min"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9318-7",
+              "display": "Albumin/creatinine ratio"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-03-06",
+        "valueQuantity": {
+          "value": 85,
+          "unit": "mg/g"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "description": "Diabetes and kidney labs bundle",
+        "content_text": "Summary for Ananya Iyer: type 2 diabetes with early diabetic kidney disease. A1c rising to 8.4%. Started empagliflozin 10 mg daily in addition to metformin. Referred to diabetes education and ophthalmology."
+      }
+    }
+  ]
+}

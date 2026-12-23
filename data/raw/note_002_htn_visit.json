@@ -1,0 +1,24 @@
+{
+  "doc_id": "NOTE-002",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Daniel Okafor",
+    "mrn": "MRN-77321904",
+    "dob": "1965-11-02",
+    "phone": "951-555-0187",
+    "email": "d.okafor@examplecorp.com",
+    "address": "88 Citrus Grove Ln, Corona, CA 92879"
+  },
+  "encounter_date": "2026-01-22",
+  "title": "Hypertension visit",
+  "text": "Daniel Okafor, date of birth 1965-11-02, presents on January 22, 2026 for blood pressure check. Office BP 152/94 mmHg, repeat 148/92. Currently on lisinopril 20 mg daily, reports occasional missed doses. No chest pain, no headache, no vision changes. Basic metabolic panel shows creatinine 1.0 and potassium 4.2. Plan: add amlodipine 5 mg daily, home BP log twice daily, return in 4 weeks.",
+  "codes": {
+    "icd10": [
+      "I10"
+    ],
+    "loinc": [
+      "2160-0",
+      "2823-3"
+    ]
+  }
+}

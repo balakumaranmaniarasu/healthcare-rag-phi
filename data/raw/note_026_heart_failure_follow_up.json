@@ -1,0 +1,21 @@
+{
+  "doc_id": "NOTE-026",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Elena Petrova",
+    "mrn": "MRN-30592817",
+    "dob": "1952-06-15",
+    "phone": "(951) 555-0125",
+    "email": "elena.petrova@examplecorp.com",
+    "address": "1025 Market St, Riverside, CA 92506"
+  },
+  "encounter_date": "2026-06-16",
+  "title": "Heart failure follow-up",
+  "text": "Patient: Elena Petrova (DOB 1952-06-15) seen on 06/16/2026 for heart failure follow-up. Weight up 2 kg, mild ankle swelling. Ejection fraction 35% on last echo. Increased furosemide to 40 mg daily. Continue carvedilol. Patient verbalized understanding of the plan.",
+  "codes": {
+    "icd10": [
+      "I50.9"
+    ],
+    "loinc": []
+  }
+}

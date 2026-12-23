@@ -1,0 +1,23 @@
+{
+  "doc_id": "NOTE-041",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Marcus Hill",
+    "mrn": "MRN-64029183",
+    "dob": "1971-10-03",
+    "phone": "(951) 555-0140",
+    "email": "marcus.hill@examplecorp.com",
+    "address": "1580 Market St, Riverside, CA 92506"
+  },
+  "encounter_date": "2026-03-07",
+  "title": "Rheumatology visit",
+  "text": "Patient: Marcus Hill (DOB 1971-10-03) seen on 03/07/2026 for rheumatology visit for rheumatoid arthritis. Morning stiffness for 1 hour, swollen wrists. CRP 18 mg/L. Methotrexate increased to 15 mg weekly with folic acid. Patient verbalized understanding of the plan.",
+  "codes": {
+    "icd10": [
+      "M06.9"
+    ],
+    "loinc": [
+      "1988-5"
+    ]
+  }
+}

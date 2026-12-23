@@ -1,0 +1,23 @@
+{
+  "doc_id": "NOTE-031",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Kevin Brooks",
+    "mrn": "MRN-13796540",
+    "dob": "1983-12-05",
+    "phone": "(951) 555-0130",
+    "email": "kevin.brooks@examplecorp.com",
+    "address": "1210 Market St, Riverside, CA 92506"
+  },
+  "encounter_date": "2026-02-04",
+  "title": "Thyroid follow-up",
+  "text": "Patient: Kevin Brooks (DOB 1983-12-05) seen on 02/04/2026 for hypothyroidism follow-up. TSH 5.6 mIU/L on levothyroxine 75 mcg. Reports fatigue. Plan: increase levothyroxine to 88 mcg and repeat TSH in 6 weeks. Follow-up interval discussed with the patient.",
+  "codes": {
+    "icd10": [
+      "E03.9"
+    ],
+    "loinc": [
+      "3016-3"
+    ]
+  }
+}

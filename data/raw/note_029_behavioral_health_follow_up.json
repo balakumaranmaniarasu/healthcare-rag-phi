@@ -1,0 +1,21 @@
+{
+  "doc_id": "NOTE-029",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Arjun Mehta",
+    "mrn": "MRN-48261937",
+    "dob": "1977-12-01",
+    "phone": "(951) 555-0128",
+    "email": "arjun.mehta@examplecorp.com",
+    "address": "1136 Market St, Ontario, CA 91761"
+  },
+  "encounter_date": "2026-09-25",
+  "title": "Behavioral health follow-up",
+  "text": "Patient: Arjun Mehta (DOB 1977-12-01) seen on 09/25/2026 for behavioral health follow-up for anxiety. GAD-7 score 9, improved from 14. Continues escitalopram 10 mg. Sleep improved. Plan: continue therapy every 2 weeks. Patient verbalized understanding of the plan.",
+  "codes": {
+    "icd10": [
+      "F41.1"
+    ],
+    "loinc": []
+  }
+}

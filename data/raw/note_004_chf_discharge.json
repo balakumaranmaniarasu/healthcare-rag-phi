@@ -1,0 +1,25 @@
+{
+  "doc_id": "NOTE-004",
+  "doc_type": "discharge_summary",
+  "patient": {
+    "name": "James Whitfield",
+    "mrn": "MRN-66104825",
+    "dob": "1954-01-30",
+    "phone": "909-555-0163",
+    "email": "j.whitfield@examplecorp.com",
+    "address": "415 Haven Ave, Rancho Cucamonga, CA 91730"
+  },
+  "encounter_date": "2026-02-18",
+  "title": "Heart failure discharge summary",
+  "text": "Discharge summary for James Whitfield (DOB 1954-01-30). Admitted 02/14/2026 with acute decompensated heart failure with reduced ejection fraction, presenting with leg swelling, orthopnea and 8 pound weight gain. Echocardiogram showed ejection fraction 30%. Diuresed with IV furosemide with net negative 6 liters. Discharged 02/18/2026 on carvedilol, sacubitril-valsartan, spironolactone and furosemide. Daily weights, 2 gram sodium diet, cardiology follow-up in 7 days.",
+  "codes": {
+    "icd10": [
+      "I50.23",
+      "I50.21"
+    ],
+    "loinc": [
+      "10230-1",
+      "29463-7"
+    ]
+  }
+}

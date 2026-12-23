@@ -1,0 +1,23 @@
+{
+  "doc_id": "NOTE-001",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Asha Raman",
+    "mrn": "MRN-48213057",
+    "dob": "1972-03-14",
+    "phone": "(951) 555-0142",
+    "email": "asha.raman@examplecorp.com",
+    "address": "1420 Magnolia Ave, Riverside, CA 92506"
+  },
+  "encounter_date": "2026-02-10",
+  "title": "Diabetes follow-up",
+  "text": "Patient: Asha Raman (DOB 1972-03-14) seen on 02/10/2026 for routine type 2 diabetes follow-up. Reports good adherence to metformin 1000 mg twice daily. Home glucose logs range 110 to 160 mg/dL. Hemoglobin A1c today is 7.1%, improved from 7.8% in November. Feet examined, no ulcers, monofilament sensation intact. Plan: continue metformin, recheck A1c in 3 months, annual dilated eye exam referral placed. Dietitian follow-up encouraged.",
+  "codes": {
+    "icd10": [
+      "E11.9"
+    ],
+    "loinc": [
+      "4548-4"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "doc_id": "NOTE-043",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "James Whitfield",
+    "mrn": "MRN-66104825",
+    "dob": "1948-01-09",
+    "phone": "(951) 555-0142",
+    "email": "james.whitfield@examplecorp.com",
+    "address": "1654 Market St, Corona, CA 92879"
+  },
+  "encounter_date": "2026-05-13",
+  "title": "Gastroenterology follow-up",
+  "text": "Patient: James Whitfield (DOB 1948-01-09) seen on 05/13/2026 for follow-up for ulcerative colitis. Two loose stools daily with occasional blood. Started mesalamine 2.4 g daily. Colonoscopy surveillance in 1 year. Follow-up interval discussed with the patient.",
+  "codes": {
+    "icd10": [
+      "K51.90"
+    ],
+    "loinc": []
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "doc_id": "NOTE-010",
+  "doc_type": "discharge_summary",
+  "patient": {
+    "name": "Thomas Nguyen",
+    "mrn": "MRN-40827651",
+    "dob": "1960-08-19",
+    "phone": "951-555-0128",
+    "email": "t.nguyen@examplecorp.com",
+    "address": "930 Van Buren Blvd, Riverside, CA 92503"
+  },
+  "encounter_date": "2026-02-06",
+  "title": "COPD discharge summary",
+  "text": "Discharge summary for Thomas Nguyen (DOB 1960-08-19). Admitted 02/02/2026 for acute exacerbation of chronic obstructive pulmonary disease with increased sputum production and dyspnea. Chest X-ray without pneumonia. Treated with nebulizers, prednisone 40 mg for 5 days and azithromycin. Required 2 liters oxygen at night. Discharged 02/06/2026 with tiotropium, albuterol inhaler, home oxygen at night, pulmonary rehab referral and smoking cessation counseling.",
+  "codes": {
+    "icd10": [
+      "J44.1"
+    ],
+    "loinc": [
+      "2708-6"
+    ]
+  }
+}

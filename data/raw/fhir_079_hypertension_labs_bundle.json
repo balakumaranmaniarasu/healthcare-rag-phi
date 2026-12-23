@@ -1,0 +1,108 @@
+{
+  "doc_id": "FHIR-079",
+  "doc_type": "fhir_bundle",
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-07-04T09:30:00Z",
+  "title": "Hypertension labs bundle",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-3057",
+        "identifier": [
+          {
+            "type": {
+              "text": "MRN"
+            },
+            "value": "MRN-48213057"
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "given": [
+              "Asha"
+            ],
+            "family": "Raman"
+          }
+        ],
+        "birthDate": "1972-03-14",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(951) 555-0173"
+          },
+          {
+            "system": "email",
+            "value": "asha.raman@examplecorp.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "2801 Market St"
+            ],
+            "city": "Ontario",
+            "state": "CA",
+            "postalCode": "91761"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-fhir-079",
+        "status": "finished",
+        "period": {
+          "start": "2026-07-04"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "I10",
+              "display": "Essential hypertension"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "text": "active"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2823-3",
+              "display": "Potassium"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-07-04",
+        "valueQuantity": {
+          "value": 3.3,
+          "unit": "mmol/L"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "description": "Hypertension labs bundle",
+        "content_text": "Summary for Asha Raman: hypertension with potassium 3.3 mmol/L on hydrochlorothiazide. Potassium supplement started."
+      }
+    }
+  ]
+}

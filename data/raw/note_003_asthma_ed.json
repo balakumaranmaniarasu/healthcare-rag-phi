@@ -1,0 +1,24 @@
+{
+  "doc_id": "NOTE-003",
+  "doc_type": "ed_note",
+  "patient": {
+    "name": "Meera Subramanian",
+    "mrn": "MRN-30581772",
+    "dob": "1988-07-21",
+    "phone": "(909) 555-0119",
+    "email": "meera.sub@examplecorp.com",
+    "address": "2210 Euclid Ave, Ontario, CA 91762"
+  },
+  "encounter_date": "2026-03-04",
+  "title": "Asthma exacerbation ED visit",
+  "text": "Patient: Meera Subramanian arrived to the emergency department on 03/04/2026 with wheezing and shortness of breath for two days after a viral upper respiratory infection. Oxygen saturation 93% on room air, respiratory rate 24. Peak flow 55% of personal best. Treated with nebulized albuterol and ipratropium three times and oral prednisone 40 mg. Improved to saturation 98%, discharged home with prednisone taper and spacer teaching. Follow up with primary care in one week.",
+  "codes": {
+    "icd10": [
+      "J45.901"
+    ],
+    "loinc": [
+      "2708-6",
+      "59408-5"
+    ]
+  }
+}

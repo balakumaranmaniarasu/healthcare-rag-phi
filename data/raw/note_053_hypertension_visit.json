@@ -1,0 +1,23 @@
+{
+  "doc_id": "NOTE-053",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Kevin Brooks",
+    "mrn": "MRN-13796540",
+    "dob": "1983-12-05",
+    "phone": "(951) 555-0152",
+    "email": "kevin.brooks@examplecorp.com",
+    "address": "2024 Market St, Corona, CA 92879"
+  },
+  "encounter_date": "2026-06-16",
+  "title": "Hypertension visit",
+  "text": "Patient: Kevin Brooks (DOB 1983-12-05) seen on 06/16/2026 for seen for high blood pressure follow-up. Home readings average 148/92. Currently on lisinopril 20 mg daily. Plan: add hydrochlorothiazide 12.5 mg and recheck in 4 weeks. Patient verbalized understanding of the plan.",
+  "codes": {
+    "icd10": [
+      "I10"
+    ],
+    "loinc": [
+      "8480-6"
+    ]
+  }
+}

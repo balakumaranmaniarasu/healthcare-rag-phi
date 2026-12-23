@@ -1,0 +1,21 @@
+{
+  "doc_id": "NOTE-060",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Sofia Ramirez",
+    "mrn": "MRN-52918374",
+    "dob": "2001-02-27",
+    "phone": "(951) 555-0159",
+    "email": "sofia.ramirez@examplecorp.com",
+    "address": "2283 Market St, Fontana, CA 92335"
+  },
+  "encounter_date": "2026-04-10",
+  "title": "Orthopedic shoulder consult",
+  "text": "Patient: Sofia Ramirez (DOB 2001-02-27) seen on 04/10/2026 for orthopedic consult for right shoulder pain after a fall. MRI shows a partial thickness supraspinatus tear. Plan: physical therapy for 6 weeks, corticosteroid injection if no improvement.",
+  "codes": {
+    "icd10": [
+      "S46.011A"
+    ],
+    "loinc": []
+  }
+}

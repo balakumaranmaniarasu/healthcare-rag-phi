@@ -1,0 +1,88 @@
+{
+  "doc_id": "FHIR-077",
+  "doc_type": "fhir_bundle",
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-05-25T09:30:00Z",
+  "title": "Postoperative follow-up bundle",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-8374",
+        "identifier": [
+          {
+            "type": {
+              "text": "MRN"
+            },
+            "value": "MRN-52918374"
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "given": [
+              "Sofia"
+            ],
+            "family": "Ramirez"
+          }
+        ],
+        "birthDate": "2001-02-27",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(951) 555-0171"
+          },
+          {
+            "system": "email",
+            "value": "sofia.ramirez@examplecorp.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "2727 Market St"
+            ],
+            "city": "Moreno Valley",
+            "state": "CA",
+            "postalCode": "92553"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-fhir-077",
+        "status": "finished",
+        "period": {
+          "start": "2026-05-25"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "Z48.817",
+              "display": "Encounter for surgical aftercare following surgery on the skin and subcutaneous tissue"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "text": "active"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "description": "Postoperative follow-up bundle",
+        "content_text": "Summary for Sofia Ramirez: postoperative follow-up after laparoscopic cholecystectomy. Incisions clean, tolerating regular diet, returned to work."
+      }
+    }
+  ]
+}

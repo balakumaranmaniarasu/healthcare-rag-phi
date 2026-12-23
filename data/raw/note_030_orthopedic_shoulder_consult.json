@@ -1,0 +1,21 @@
+{
+  "doc_id": "NOTE-030",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Asha Raman",
+    "mrn": "MRN-48213057",
+    "dob": "1972-03-14",
+    "phone": "(951) 555-0129",
+    "email": "asha.raman@examplecorp.com",
+    "address": "1173 Market St, Fontana, CA 92335"
+  },
+  "encounter_date": "2026-01-01",
+  "title": "Orthopedic shoulder consult",
+  "text": "Patient: Asha Raman (DOB 1972-03-14) seen on 01/01/2026 for orthopedic consult for right shoulder pain after a fall. MRI shows a partial thickness supraspinatus tear. Plan: physical therapy for 6 weeks, corticosteroid injection if no improvement.",
+  "codes": {
+    "icd10": [
+      "S46.011A"
+    ],
+    "loinc": []
+  }
+}

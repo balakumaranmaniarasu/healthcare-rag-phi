@@ -1,0 +1,21 @@
+{
+  "doc_id": "NOTE-065",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "James Whitfield",
+    "mrn": "MRN-66104825",
+    "dob": "1948-01-09",
+    "phone": "(951) 555-0164",
+    "email": "james.whitfield@examplecorp.com",
+    "address": "2468 Market St, Fontana, CA 92335"
+  },
+  "encounter_date": "2026-09-25",
+  "title": "Neurology headache visit",
+  "text": "Patient: James Whitfield (DOB 1948-01-09) seen on 09/25/2026 for neurology visit for tension headaches 3 days a week. No migraine aura. Started amitriptyline 10 mg at night. Advised to limit over the counter pain relievers. Patient verbalized understanding of the plan.",
+  "codes": {
+    "icd10": [
+      "G44.209"
+    ],
+    "loinc": []
+  }
+}

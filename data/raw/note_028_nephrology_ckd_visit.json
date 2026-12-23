@@ -1,0 +1,23 @@
+{
+  "doc_id": "NOTE-028",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Ananya Iyer",
+    "mrn": "MRN-92651837",
+    "dob": "1990-02-11",
+    "phone": "(951) 555-0127",
+    "email": "ananya.iyer@examplecorp.com",
+    "address": "1099 Market St, Corona, CA 92879"
+  },
+  "encounter_date": "2026-08-22",
+  "title": "Nephrology CKD visit",
+  "text": "Patient: Ananya Iyer (DOB 1990-02-11) seen on 08/22/2026 for nephrology visit for chronic kidney disease stage 3a. eGFR 52 mL/min, stable. Urine albumin mildly elevated. Continue ACE inhibitor, avoid NSAIDs. Follow-up interval discussed with the patient.",
+  "codes": {
+    "icd10": [
+      "N18.31"
+    ],
+    "loinc": [
+      "33914-3"
+    ]
+  }
+}

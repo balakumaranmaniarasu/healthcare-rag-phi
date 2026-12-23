@@ -1,0 +1,108 @@
+{
+  "doc_id": "FHIR-071",
+  "doc_type": "fhir_bundle",
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-07-13T09:30:00Z",
+  "title": "Thyroid labs bundle",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-7360",
+        "identifier": [
+          {
+            "type": {
+              "text": "MRN"
+            },
+            "value": "MRN-21947360"
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "given": [
+              "Lucia"
+            ],
+            "family": "Fernandez"
+          }
+        ],
+        "birthDate": "1996-06-30",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(951) 555-0165"
+          },
+          {
+            "system": "email",
+            "value": "lucia.fernandez@examplecorp.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "2505 Market St"
+            ],
+            "city": "Riverside",
+            "state": "CA",
+            "postalCode": "92506"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-fhir-071",
+        "status": "finished",
+        "period": {
+          "start": "2026-07-13"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E05.90",
+              "display": "Thyrotoxicosis, unspecified"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "text": "active"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "3016-3",
+              "display": "TSH"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-07-13",
+        "valueQuantity": {
+          "value": 0.02,
+          "unit": "mIU/L"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "description": "Thyroid labs bundle",
+        "content_text": "Summary for Lucia Fernandez: hyperthyroidism. TSH suppressed at 0.02 mIU/L, free T4 elevated. Started methimazole 10 mg daily."
+      }
+    }
+  ]
+}

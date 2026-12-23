@@ -1,0 +1,108 @@
+{
+  "doc_id": "FHIR-078",
+  "doc_type": "fhir_bundle",
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-06-27T09:30:00Z",
+  "title": "Lipid management bundle",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-0193",
+        "identifier": [
+          {
+            "type": {
+              "text": "MRN"
+            },
+            "value": "MRN-82640193"
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "given": [
+              "Samuel"
+            ],
+            "family": "Adeyemi"
+          }
+        ],
+        "birthDate": "1945-11-29",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(951) 555-0172"
+          },
+          {
+            "system": "email",
+            "value": "samuel.adeyemi@examplecorp.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "2764 Market St"
+            ],
+            "city": "Corona",
+            "state": "CA",
+            "postalCode": "92879"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-fhir-078",
+        "status": "finished",
+        "period": {
+          "start": "2026-06-27"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E78.5",
+              "display": "Hyperlipidemia, unspecified"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "text": "active"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "13457-7",
+              "display": "LDL cholesterol"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-06-27",
+        "valueQuantity": {
+          "value": 172,
+          "unit": "mg/dL"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "description": "Lipid management bundle",
+        "content_text": "Summary for Samuel Adeyemi: hyperlipidemia. LDL 172 mg/dL despite diet changes. Started atorvastatin 20 mg daily."
+      }
+    }
+  ]
+}

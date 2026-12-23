@@ -1,0 +1,203 @@
+{
+  "k": 3,
+  "questions": 15,
+  "hits": 15,
+  "hit_rate_at_k": 1.0,
+  "details": [
+    {
+      "id": "Q01",
+      "question": "What was the hemoglobin A1c at the routine type 2 diabetes follow-up on metformin?",
+      "expected_doc_ids": [
+        "NOTE-001"
+      ],
+      "retrieved_doc_ids": [
+        "NOTE-001",
+        "NOTE-051",
+        "NOTE-021"
+      ],
+      "hit": true
+    },
+    {
+      "id": "Q02",
+      "question": "Which patient had high blood pressure and was started on amlodipine?",
+      "expected_doc_ids": [
+        "NOTE-002"
+      ],
+      "retrieved_doc_ids": [
+        "NOTE-002",
+        "FHIR-079",
+        "NOTE-023"
+      ],
+      "hit": true
+    },
+    {
+      "id": "Q03",
+      "question": "How was the asthma attack with wheezing treated in the emergency department?",
+      "expected_doc_ids": [
+        "NOTE-003"
+      ],
+      "retrieved_doc_ids": [
+        "NOTE-025",
+        "NOTE-003",
+        "NOTE-055"
+      ],
+      "hit": true
+    },
+    {
+      "id": "Q04",
+      "question": "What was the ejection fraction in the heart failure discharge summary?",
+      "expected_doc_ids": [
+        "NOTE-004"
+      ],
+      "retrieved_doc_ids": [
+        "NOTE-004",
+        "FHIR-067",
+        "NOTE-026"
+      ],
+      "hit": true
+    },
+    {
+      "id": "Q05",
+      "question": "Why was a three hour glucose tolerance test scheduled during the prenatal visit at 28 weeks?",
+      "expected_doc_ids": [
+        "NOTE-005"
+      ],
+      "retrieved_doc_ids": [
+        "NOTE-005",
+        "NOTE-027",
+        "NOTE-057"
+      ],
+      "hit": true
+    },
+    {
+      "id": "Q06",
+      "question": "What is the eGFR for the patient with chronic kidney disease stage 3b?",
+      "expected_doc_ids": [
+        "NOTE-006"
+      ],
+      "retrieved_doc_ids": [
+        "FHIR-066",
+        "NOTE-006",
+        "NOTE-028"
+      ],
+      "hit": true
+    },
+    {
+      "id": "Q07",
+      "question": "What was the PHQ-9 score for the patient with depression taking sertraline?",
+      "expected_doc_ids": [
+        "NOTE-007"
+      ],
+      "retrieved_doc_ids": [
+        "NOTE-007",
+        "NOTE-029",
+        "NOTE-059"
+      ],
+      "hit": true
+    },
+    {
+      "id": "Q08",
+      "question": "Which MRI showed a medial meniscus tear after a basketball injury?",
+      "expected_doc_ids": [
+        "NOTE-008"
+      ],
+      "retrieved_doc_ids": [
+        "NOTE-008",
+        "NOTE-060",
+        "NOTE-030"
+      ],
+      "hit": true
+    },
+    {
+      "id": "Q09",
+      "question": "Why was the levothyroxine dose increased for hypothyroidism?",
+      "expected_doc_ids": [
+        "NOTE-009"
+      ],
+      "retrieved_doc_ids": [
+        "NOTE-009",
+        "NOTE-031",
+        "NOTE-061"
+      ],
+      "hit": true
+    },
+    {
+      "id": "Q10",
+      "question": "What discharge plan was given after the COPD exacerbation, including home oxygen?",
+      "expected_doc_ids": [
+        "NOTE-010"
+      ],
+      "retrieved_doc_ids": [
+        "NOTE-062",
+        "NOTE-032",
+        "NOTE-010"
+      ],
+      "hit": true
+    },
+    {
+      "id": "Q11",
+      "question": "What were the LDL cholesterol and triglyceride results on the fasting lipid panel?",
+      "expected_doc_ids": [
+        "LAB-011"
+      ],
+      "retrieved_doc_ids": [
+        "LAB-033",
+        "LAB-063",
+        "LAB-011"
+      ],
+      "hit": true
+    },
+    {
+      "id": "Q12",
+      "question": "Which lab results show iron deficiency anemia with low ferritin?",
+      "expected_doc_ids": [
+        "LAB-012"
+      ],
+      "retrieved_doc_ids": [
+        "FHIR-069",
+        "LAB-012",
+        "FHIR-080"
+      ],
+      "hit": true
+    },
+    {
+      "id": "Q13",
+      "question": "Which patient has migraines and possible medication overuse of sumatriptan?",
+      "expected_doc_ids": [
+        "NOTE-013"
+      ],
+      "retrieved_doc_ids": [
+        "NOTE-013",
+        "NOTE-065",
+        "NOTE-035"
+      ],
+      "hit": true
+    },
+    {
+      "id": "Q14",
+      "question": "Which patient was started on apixaban for new atrial fibrillation?",
+      "expected_doc_ids": [
+        "FHIR-016"
+      ],
+      "retrieved_doc_ids": [
+        "FHIR-073",
+        "FHIR-016",
+        "NOTE-049"
+      ],
+      "hit": true
+    },
+    {
+      "id": "Q15",
+      "question": "What was the T-score on the DXA bone density scan for osteoporosis?",
+      "expected_doc_ids": [
+        "FHIR-019"
+      ],
+      "retrieved_doc_ids": [
+        "FHIR-019",
+        "FHIR-075",
+        "NOTE-044"
+      ],
+      "hit": true
+    }
+  ]
+}

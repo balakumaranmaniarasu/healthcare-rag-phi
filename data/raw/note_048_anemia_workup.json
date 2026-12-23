@@ -1,0 +1,23 @@
+{
+  "doc_id": "NOTE-048",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Elena Petrova",
+    "mrn": "MRN-30592817",
+    "dob": "1952-06-15",
+    "phone": "(951) 555-0147",
+    "email": "elena.petrova@examplecorp.com",
+    "address": "1839 Market St, Corona, CA 92879"
+  },
+  "encounter_date": "2026-01-01",
+  "title": "Anemia workup",
+  "text": "Patient: Elena Petrova (DOB 1952-06-15) seen on 01/01/2026 for workup for fatigue and anemia. Vitamin B12 180 pg/mL, low. Started monthly B12 injections. Checked for pernicious anemia antibodies.",
+  "codes": {
+    "icd10": [
+      "D51.9"
+    ],
+    "loinc": [
+      "2132-9"
+    ]
+  }
+}

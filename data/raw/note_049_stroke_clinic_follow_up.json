@@ -1,0 +1,21 @@
+{
+  "doc_id": "NOTE-049",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Daniel Okafor",
+    "mrn": "MRN-77321904",
+    "dob": "1965-08-02",
+    "phone": "(951) 555-0148",
+    "email": "daniel.okafor@examplecorp.com",
+    "address": "1876 Market St, Ontario, CA 91761"
+  },
+  "encounter_date": "2026-02-04",
+  "title": "Stroke clinic follow-up",
+  "text": "Patient: Daniel Okafor (DOB 1965-08-02) seen on 02/04/2026 for stroke clinic follow-up 3 months after ischemic stroke. Mild residual left hand weakness. Continues clopidogrel and atorvastatin 80 mg. Blood pressure at goal. Follow-up interval discussed with the patient.",
+  "codes": {
+    "icd10": [
+      "I63.9"
+    ],
+    "loinc": []
+  }
+}

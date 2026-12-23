@@ -1,0 +1,23 @@
+{
+  "doc_id": "NOTE-023",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Samuel Adeyemi",
+    "mrn": "MRN-82640193",
+    "dob": "1945-11-29",
+    "phone": "(951) 555-0122",
+    "email": "samuel.adeyemi@examplecorp.com",
+    "address": "914 Market St, Corona, CA 92879"
+  },
+  "encounter_date": "2026-03-07",
+  "title": "Hypertension visit",
+  "text": "Patient: Samuel Adeyemi (DOB 1945-11-29) seen on 03/07/2026 for seen for high blood pressure follow-up. Home readings average 148/92. Currently on lisinopril 20 mg daily. Plan: add hydrochlorothiazide 12.5 mg and recheck in 4 weeks. Patient verbalized understanding of the plan.",
+  "codes": {
+    "icd10": [
+      "I10"
+    ],
+    "loinc": [
+      "8480-6"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "doc_id": "NOTE-056",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Fatima Al-Sayed",
+    "mrn": "MRN-88420193",
+    "dob": "1987-04-25",
+    "phone": "(951) 555-0155",
+    "email": "fatima.al-sayed@examplecorp.com",
+    "address": "2135 Market St, Riverside, CA 92506"
+  },
+  "encounter_date": "2026-09-25",
+  "title": "Heart failure follow-up",
+  "text": "Patient: Fatima Al-Sayed (DOB 1987-04-25) seen on 09/25/2026 for heart failure follow-up. Weight up 2 kg, mild ankle swelling. Ejection fraction 35% on last echo. Increased furosemide to 40 mg daily. Continue carvedilol. Patient verbalized understanding of the plan.",
+  "codes": {
+    "icd10": [
+      "I50.9"
+    ],
+    "loinc": []
+  }
+}

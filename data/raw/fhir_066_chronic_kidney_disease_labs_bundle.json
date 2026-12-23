@@ -1,0 +1,128 @@
+{
+  "doc_id": "FHIR-066",
+  "doc_type": "fhir_bundle",
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-02-03T09:30:00Z",
+  "title": "Chronic kidney disease labs bundle",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-1904",
+        "identifier": [
+          {
+            "type": {
+              "text": "MRN"
+            },
+            "value": "MRN-77321904"
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "given": [
+              "Daniel"
+            ],
+            "family": "Okafor"
+          }
+        ],
+        "birthDate": "1965-08-02",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(951) 555-0160"
+          },
+          {
+            "system": "email",
+            "value": "daniel.okafor@examplecorp.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "2320 Market St"
+            ],
+            "city": "Riverside",
+            "state": "CA",
+            "postalCode": "92506"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-fhir-066",
+        "status": "finished",
+        "period": {
+          "start": "2026-02-03"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "N18.4",
+              "display": "Chronic kidney disease, stage 4"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "text": "active"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "33914-3",
+              "display": "eGFR"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-02-03",
+        "valueQuantity": {
+          "value": 26,
+          "unit": "mL/min"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-02-03",
+        "valueQuantity": {
+          "value": 2.6,
+          "unit": "mg/dL"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "description": "Chronic kidney disease labs bundle",
+        "content_text": "Summary for Daniel Okafor: chronic kidney disease stage 4. eGFR declined to 26 mL/min. Referred for dialysis education and vascular access planning."
+      }
+    }
+  ]
+}

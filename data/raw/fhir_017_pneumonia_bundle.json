@@ -1,0 +1,128 @@
+{
+  "doc_id": "FHIR-017",
+  "doc_type": "fhir_bundle",
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-01-12T10:15:00Z",
+  "title": "Community acquired pneumonia bundle",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-6540",
+        "identifier": [
+          {
+            "type": {
+              "text": "MRN"
+            },
+            "value": "MRN-13796540"
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "given": [
+              "Kevin"
+            ],
+            "family": "Brooks"
+          }
+        ],
+        "birthDate": "1977-06-26",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "714-555-0104"
+          },
+          {
+            "system": "email",
+            "value": "kevin.brooks@examplecorp.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "612 Brookhurst St"
+            ],
+            "city": "Anaheim",
+            "state": "CA",
+            "postalCode": "92804"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-fhir-017",
+        "status": "finished",
+        "period": {
+          "start": "2026-01-12"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "J18.9",
+              "display": "Pneumonia, unspecified organism"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "text": "active"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-01-12",
+        "valueQuantity": {
+          "value": 38.8,
+          "unit": "Cel"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "6690-2",
+              "display": "Leukocytes"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-01-12",
+        "valueQuantity": {
+          "value": 14.2,
+          "unit": "10*3/uL"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "description": "Community acquired pneumonia bundle",
+        "content_text": "Summary for Kevin Brooks: community acquired pneumonia of the right lower lobe confirmed on chest X-ray. Fever 101.8 F, productive cough, WBC 14.2. Treated as outpatient with amoxicillin-clavulanate for 5 days and azithromycin. Return precautions reviewed."
+      }
+    }
+  ]
+}

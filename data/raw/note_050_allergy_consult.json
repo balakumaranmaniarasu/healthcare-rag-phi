@@ -1,0 +1,21 @@
+{
+  "doc_id": "NOTE-050",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Ananya Iyer",
+    "mrn": "MRN-92651837",
+    "dob": "1990-02-11",
+    "phone": "(951) 555-0149",
+    "email": "ananya.iyer@examplecorp.com",
+    "address": "1913 Market St, Fontana, CA 92335"
+  },
+  "encounter_date": "2026-03-07",
+  "title": "Allergy consult",
+  "text": "Patient: Ananya Iyer (DOB 1990-02-11) seen on 03/07/2026 for allergy consult for seasonal rhinitis with sneezing and itchy eyes each spring. Started fluticasone nasal spray and cetirizine. Skin testing offered. Patient verbalized understanding of the plan.",
+  "codes": {
+    "icd10": [
+      "J30.2"
+    ],
+    "loinc": []
+  }
+}

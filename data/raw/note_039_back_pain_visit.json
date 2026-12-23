@@ -1,0 +1,21 @@
+{
+  "doc_id": "NOTE-039",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Luis Ortega",
+    "mrn": "MRN-24817063",
+    "dob": "1969-07-07",
+    "phone": "(951) 555-0138",
+    "email": "luis.ortega@examplecorp.com",
+    "address": "1506 Market St, Ontario, CA 91761"
+  },
+  "encounter_date": "2026-01-01",
+  "title": "Back pain visit",
+  "text": "Patient: Luis Ortega (DOB 1969-07-07) seen on 01/01/2026 for low back pain for 3 weeks after lifting, no leg weakness or numbness. Plan: physical therapy, naproxen as needed, imaging only if symptoms persist beyond 6 weeks.",
+  "codes": {
+    "icd10": [
+      "M54.50"
+    ],
+    "loinc": []
+  }
+}

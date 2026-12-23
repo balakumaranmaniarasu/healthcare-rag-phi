@@ -1,0 +1,23 @@
+{
+  "doc_id": "NOTE-022",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Priya Natarajan",
+    "mrn": "MRN-31847265",
+    "dob": "1980-05-19",
+    "phone": "(951) 555-0121",
+    "email": "priya.natarajan@examplecorp.com",
+    "address": "877 Market St, Moreno Valley, CA 92553"
+  },
+  "encounter_date": "2026-02-04",
+  "title": "Diabetes follow-up",
+  "text": "Patient: Priya Natarajan (DOB 1980-05-19) seen on 02/04/2026 for seen for type 2 diabetes review. Continues glipizide 5 mg daily. Reports occasional hypoglycemia in the afternoon. Hemoglobin A1c is 6.8%. Plan: reduce glipizide and review diet. Follow-up interval discussed with the patient.",
+  "codes": {
+    "icd10": [
+      "E11.9"
+    ],
+    "loinc": [
+      "4548-4"
+    ]
+  }
+}

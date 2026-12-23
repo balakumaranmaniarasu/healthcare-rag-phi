@@ -1,0 +1,108 @@
+{
+  "doc_id": "FHIR-020",
+  "doc_type": "fhir_bundle",
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-03-09T10:15:00Z",
+  "title": "GERD gastroenterology bundle",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-0193",
+        "identifier": [
+          {
+            "type": {
+              "text": "MRN"
+            },
+            "value": "MRN-88420193"
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "given": [
+              "Fatima"
+            ],
+            "family": "Al-Sayed"
+          }
+        ],
+        "birthDate": "1981-12-05",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(714) 555-0158"
+          },
+          {
+            "system": "email",
+            "value": "fatima.alsayed@examplecorp.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "3050 Orangethorpe Ave"
+            ],
+            "city": "Fullerton",
+            "state": "CA",
+            "postalCode": "92831"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-fhir-020",
+        "status": "finished",
+        "period": {
+          "start": "2026-03-09"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "K21.9",
+              "display": "Gastro-esophageal reflux disease without esophagitis"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "text": "active"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "17780-8",
+              "display": "H. pylori stool antigen"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-03-09",
+        "valueQuantity": {
+          "value": "negative",
+          "unit": ""
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "description": "GERD gastroenterology bundle",
+        "content_text": "Summary for Fatima Al-Sayed: gastroesophageal reflux disease with heartburn and regurgitation 4 nights per week despite lifestyle changes. Started omeprazole 20 mg daily before breakfast for 8 weeks. Alarm symptoms such as trouble swallowing, weight loss or bleeding reviewed and absent. H. pylori stool antigen negative."
+      }
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "doc_id": "FHIR-070",
+  "doc_type": "fhir_bundle",
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-06-11T09:30:00Z",
+  "title": "Liver labs bundle",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-4628",
+        "identifier": [
+          {
+            "type": {
+              "text": "MRN"
+            },
+            "value": "MRN-37194628"
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "given": [
+              "Owen"
+            ],
+            "family": "Murphy"
+          }
+        ],
+        "birthDate": "1959-08-18",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(951) 555-0164"
+          },
+          {
+            "system": "email",
+            "value": "owen.murphy@examplecorp.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "2468 Market St"
+            ],
+            "city": "Fontana",
+            "state": "CA",
+            "postalCode": "92335"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-fhir-070",
+        "status": "finished",
+        "period": {
+          "start": "2026-06-11"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "K76.0",
+              "display": "Fatty liver, not elsewhere classified"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "text": "active"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "1742-6",
+              "display": "ALT"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-06-11",
+        "valueQuantity": {
+          "value": 88,
+          "unit": "U/L"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "1920-8",
+              "display": "AST"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-06-11",
+        "valueQuantity": {
+          "value": 72,
+          "unit": "U/L"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "description": "Liver labs bundle",
+        "content_text": "Summary for Owen Murphy: elevated liver enzymes. ALT 88 U/L, AST 72 U/L. Ultrasound shows fatty liver. Advised weight loss and alcohol avoidance."
+      }
+    }
+  ]
+}

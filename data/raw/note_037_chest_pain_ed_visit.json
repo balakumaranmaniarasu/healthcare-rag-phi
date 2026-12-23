@@ -1,0 +1,23 @@
+{
+  "doc_id": "NOTE-037",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Robert Chen",
+    "mrn": "MRN-55039218",
+    "dob": "1958-09-17",
+    "phone": "(951) 555-0136",
+    "email": "robert.chen@examplecorp.com",
+    "address": "1432 Market St, Moreno Valley, CA 92553"
+  },
+  "encounter_date": "2026-08-22",
+  "title": "Chest pain ED visit",
+  "text": "Patient: Robert Chen (DOB 1958-09-17) seen on 08/22/2026 for emergency visit for chest pain on exertion. ECG shows no ST changes, troponin negative twice. Stress test scheduled. Started aspirin 81 mg. Follow-up interval discussed with the patient.",
+  "codes": {
+    "icd10": [
+      "R07.9"
+    ],
+    "loinc": [
+      "10839-9"
+    ]
+  }
+}

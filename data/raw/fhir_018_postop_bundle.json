@@ -1,0 +1,108 @@
+{
+  "doc_id": "FHIR-018",
+  "doc_type": "fhir_bundle",
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-03-18T10:15:00Z",
+  "title": "Postoperative appendectomy bundle",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-7360",
+        "identifier": [
+          {
+            "type": {
+              "text": "MRN"
+            },
+            "value": "MRN-21947360"
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "given": [
+              "Lucia"
+            ],
+            "family": "Fernandez"
+          }
+        ],
+        "birthDate": "1995-09-09",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(626) 555-0175"
+          },
+          {
+            "system": "email",
+            "value": "lucia.fernandez@examplecorp.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "730 Mission Blvd"
+            ],
+            "city": "Pomona",
+            "state": "CA",
+            "postalCode": "91766"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-fhir-018",
+        "status": "finished",
+        "period": {
+          "start": "2026-03-18"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "K35.80",
+              "display": "Unspecified acute appendicitis"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "text": "active"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8310-5",
+              "display": "Body temperature"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-03-18",
+        "valueQuantity": {
+          "value": 36.9,
+          "unit": "Cel"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "description": "Postoperative appendectomy bundle",
+        "content_text": "Summary for Lucia Fernandez: postoperative day 7 check after laparoscopic appendectomy performed on March 11, 2026 for acute appendicitis. Incisions clean and dry, no fever, tolerating regular diet. Pathology confirmed acute appendicitis without perforation. Cleared to return to work with no lifting over 10 pounds for 2 weeks."
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "doc_id": "NOTE-032",
+  "doc_type": "progress_note",
+  "patient": {
+    "name": "Grace Osei",
+    "mrn": "MRN-19047382",
+    "dob": "1989-09-12",
+    "phone": "(951) 555-0131",
+    "email": "grace.osei@examplecorp.com",
+    "address": "1247 Market St, Moreno Valley, CA 92553"
+  },
+  "encounter_date": "2026-03-07",
+  "title": "COPD follow-up",
+  "text": "Patient: Grace Osei (DOB 1989-09-12) seen on 03/07/2026 for COPD follow-up after discharge. Using tiotropium daily and albuterol as needed. No home oxygen required now. Completed pulmonary rehab referral. Patient verbalized understanding of the plan.",
+  "codes": {
+    "icd10": [
+      "J44.9"
+    ],
+    "loinc": []
+  }
+}

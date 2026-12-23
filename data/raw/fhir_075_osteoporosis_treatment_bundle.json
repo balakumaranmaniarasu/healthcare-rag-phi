@@ -1,0 +1,108 @@
+{
+  "doc_id": "FHIR-075",
+  "doc_type": "fhir_bundle",
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-03-21T09:30:00Z",
+  "title": "Osteoporosis treatment bundle",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-1772",
+        "identifier": [
+          {
+            "type": {
+              "text": "MRN"
+            },
+            "value": "MRN-30581772"
+          }
+        ],
+        "name": [
+          {
+            "use": "official",
+            "given": [
+              "Meera"
+            ],
+            "family": "Subramanian"
+          }
+        ],
+        "birthDate": "1994-11-20",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "(951) 555-0169"
+          },
+          {
+            "system": "email",
+            "value": "meera.subramanian@examplecorp.com"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "2653 Market St"
+            ],
+            "city": "Fontana",
+            "state": "CA",
+            "postalCode": "92335"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-fhir-075",
+        "status": "finished",
+        "period": {
+          "start": "2026-03-21"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "M81.0",
+              "display": "Age-related osteoporosis without current pathological fracture"
+            }
+          ]
+        },
+        "clinicalStatus": {
+          "text": "active"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "62292-8",
+              "display": "25-hydroxyvitamin D"
+            }
+          ]
+        },
+        "effectiveDateTime": "2026-03-21",
+        "valueQuantity": {
+          "value": 24,
+          "unit": "ng/mL"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "description": "Osteoporosis treatment bundle",
+        "content_text": "Summary for Meera Subramanian: osteoporosis treatment follow-up. Started alendronate 70 mg weekly with calcium and vitamin D. Repeat DXA in 2 years."
+      }
+    }
+  ]
+}
